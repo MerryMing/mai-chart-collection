@@ -151,16 +151,16 @@
     </Notes>
   </notesData>
   <utageKanjiName>奏</utageKanjiName>
-  <comment>LETSPLAY!!</comment>
+  <comment>LET'S PLAY!!</comment>
   <utagePlayStyle>1</utagePlayStyle>
   <fixedOptions>
     <FixedOption>
-      <_fixedOptionName>None</_fixedOptionName>
-      <_fixedOptionValue>None</_fixedOptionValue>
+      <_fixedOptionName>Mirror</_fixedOptionName>
+      <_fixedOptionValue>Normal</_fixedOptionValue>
     </FixedOption>
     <FixedOption>
-      <_fixedOptionName>None</_fixedOptionName>
-      <_fixedOptionValue>None</_fixedOptionValue>
+      <_fixedOptionName>TrackSkip</_fixedOptionName>
+      <_fixedOptionValue>Off</_fixedOptionValue>
     </FixedOption>
     <FixedOption>
       <_fixedOptionName>None</_fixedOptionName>
