@@ -19,6 +19,8 @@
 
 ## 致谢
 
+**感谢 [SimaiHub](https://simaihub.dev) 带来的最新最热谱面！！！** 如果有下载adx谱面的需求可以前往此站点。
+
 本项目离不开 Simon 大佬制作的 [HachimiDX](https://github.com/ck2739046/HachimiDX) 抄谱器的支持。
 
 如果着急想玩到最新最热的小伙伴可以尝试自己部署使用，不要忘记给项目 Star 支持！！！
