@@ -69,7 +69,7 @@
 <sub>可视化 maimai 谱面编辑器，简单、直观、易上手</sub>
 </td>
 <td align="center" width="200" valign="top">
-<a href="https://github.com/fanfaredash/MiaCode" target="_blank"><img src="https://raw.githubusercontent.com/fanfaredash/MiaCode/refs/heads/main/resources/icons/app.png" alt="MiaCode" height="64"><br><b>MiaCode</b></a><br>
+<a href="https://github.com/Team-MiaCode/MiaCode" target="_blank"><img src="https://raw.githubusercontent.com/Team-MiaCode/MiaCode/refs/heads/main/resources/icons/app.png" alt="MiaCode" height="64"><br><b>MiaCode</b></a><br>
 <sub>面向 simai 语法的谱面编辑器 / 预览器 / 导出工具</sub>
 </td>
 <td align="center" width="200" valign="top">
